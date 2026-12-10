@@ -8516,7 +8516,7 @@
     B[59][69] = [4, "Rillie Bank", "Rillie_Bank"];
 
     // ------------------------------------------------
-    // Kempsterbank
+    // Edgecombe
     // ------------------------------------------------
     B[50][70] = [33, "Wasteland", "Wasteland_70%2C50"];
     B[51][70] = [30, "Morrow Lane", "Morrow_Lane_%28Edgecombe%29"];
@@ -11088,14 +11088,14 @@
     B[79][49] = [16, "Deny Hotel", "The_Deny_Hotel_%28Tapton%29"];
 
     // ------------------------------------------------
-    // Edgecombe
+    // Kempsterbank
     // ------------------------------------------------
     B[70][50] = [10, "Isherwood Cinema", "Isherwood_Cinema"];
     B[71][50] = [30, "Rodd Square", "Rodd_Square"];
     B[72][50] = [31, "Sanford Towers", "Sanford_Towers"];
     B[73][50] = [30, "Cave Walk", "Cave_Walk"];
     B[74][50] = [3, "Bramwell Auto Repair", "Bramwell_Auto_Repair"];
-    B[75][50] = [5, "Dobbs Building", "The_Dobbs_Building"];
+    B[75][50] = [23, "Dobbs Building", "The_Dobbs_Building"];
     B[76][50] = [21, "Rawle Monument", "The_Rawle_Monument"];
     B[77][50] = [30, "Cridlin Drive", "Cridlin_Drive"];
     B[78][50] = [30, "Cayley Walk", "Cayley_Walk"];
@@ -11178,7 +11178,7 @@
     B[71][56] = [30, "Hensler Walk", "Hensler_Walk"];
     B[72][56] = [11, "Club Crook", "Club_Crook"];
     B[73][56] = [15, "Titus General Hospital", "Titus_General_Hospital"];
-    B[74][56] = [23, "Bornard Building", "The_Bornard_Building"];
+    B[74][56] = [5, "Bornard Building", "The_Bornard_Building"];
     B[75][56] = [23, "Jillard Building", "The_Jillard_Building"];
     B[76][56] = [
       15,
